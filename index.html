@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MC STORY | Loja de Blusas Masculinas</title>
+  <link rel="stylesheet" href="style/style.css" />
+</head>
+<body>
+  <header id="main-header">
+    <div class="container flex-header">
+      <h1 class="logo">MC STORY</h1>
+
+      <nav>
+        <ul class="menu flex-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#provador">Provador Virtual</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <form class="search-form" id="search-form">
+        <input type="search" id="search" placeholder="Buscar blusas..." />
+        <button type="submit">🔍</button>
+      </form>
+
+      <!-- Ícone do Carrinho (canto superior) -->
+      <button id="cart-button" aria-label="Abrir carrinho">
+        🛒 <span id="cart-count" class="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="intro container">
+      <div class="text-box">
+        <h2>Bem-vindo à MC STORY</h2>
+        <p>Descubra nossa coleção exclusiva de blusas masculinas. Qualidade e estilo para todas as ocasiões.</p>
+      </div>
+      <div class="image-box">
+        <img src="IMAGENS/MCD2.webp" alt="Moletom MCD" />
+      </div>
+    </section>
+
+    <section id="produtos" class="produtos container">
+      <h2>Confira agora:</h2>
+      <div class="cards flex-cards" id="lista-produtos">
+        <article class="card" data-nome="Blusa MCD Casual">
+          <img src="IMAGENS/MCD4.webp" alt="Blusa MCD Casual" />
+          <h3>Blusa MCD Casual</h3>
+          <p class="price">R$ 75,00</p>
+          <button class="btn-carrinho" data-nome="Blusa MCD Casual" data-preco="75">Adicionar ao Carrinho</button>
+        </article>
+
+        <article class="card" data-nome="Blusa MCD Inflabee">
+          <img src="IMAGENS/MCD5.jpeg" alt="Blusa MCD Inflabee" />
+          <h3>Blusa MCD Inflabee</h3>
+          <p class="price">R$ 70,00</p>
+          <button class="btn-carrinho" data-nome="Blusa MCD Inflabee" data-preco="70">Adicionar ao Carrinho</button>
+        </article>
+
+        <article class="card" data-nome="Kit MCD 772">
+          <img src="IMAGENS/MCDCONJ2.jpeg" alt="Kit MCD 772" />
+          <h3>Kit MCD 772</h3>
+          <p class="price">R$ 135,00</p>
+          <button class="btn-carrinho" data-nome="Kit MCD 772" data-preco="135">Adicionar ao Carrinho</button>
+        </article>
+
+        <article class="card" data-nome="Boné LOST">
+          <img src="IMAGENS/lost boné.jpeg" alt="Boné LOST" />
+          <h3>Boné LOST</h3>
+          <p class="price">R$ 120,00</p>
+          <button class="btn-carrinho" data-nome="Boné LOST" data-preco="120">Adicionar ao Carrinho</button>
+        </article>
+
+        <article class="card" data-nome="Kit MCD Magnolia">
+          <img src="IMAGENS/MCDCONJUNTO.jpeg" alt="Kit MCD Magnolia" />
+          <h3>Kit MCD Magnolia</h3>
+          <p class="price">R$ 175,00</p>
+          <button class="btn-carrinho" data-nome="Kit MCD Magnolia" data-preco="175">Adicionar ao Carrinho</button>
+        </article>
+
+        <article class="card" data-nome="Blusa Lacoste Polo">
+          <img src="IMAGENS/lacostep.jpg" alt="Blusa Lacoste Polo" />
+          <h3>Blusa Lacoste Polo</h3>
+          <p class="price">R$ 85,00</p>
+          <button class="btn-carrinho" data-nome="Blusa Lacoste Polo" data-preco="85">Adicionar ao Carrinho</button>
+        </article>
+
+        <article class="card" data-nome="Blusa Lacoste Simples">
+          <img src="IMAGENS/lacoste.webp" alt="Blusa Lacoste Simples" />
+          <h3>Blusa Lacoste Simples</h3>
+          <p class="price">R$ 55,00</p>
+          <button class="btn-carrinho" data-nome="Blusa Lacoste Simples" data-preco="55">Adicionar ao Carrinho</button>
+        </article>
+
+        <article class="card" data-nome="Blusa Lacoste Simples 2">
+          <img src="IMAGENS/lacoste2.png" alt="Blusa Lacoste Simples 2" />
+          <h3>Blusa Lacoste Simples 2</h3>
+          <p class="price">R$ 45,00</p>
+          <button class="btn-carrinho" data-nome="Blusa Lacoste Simples 2" data-preco="45">Adicionar ao Carrinho</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sessão de carrinho antiga (mantida como parte da página) -->
+    <section id="carrinho" class="carrinho-container container">
+      <h2>🛒 Carrinho de Compras</h2>
+      <ul id="lista-carrinho">
+        <li>Nenhum item no carrinho.</li>
+      </ul>
+      <p id="total">Total: R$ 0,00</p>
+    </section>
+
+    <section id="provador" class="provador container">
+      <h2>Provador Virtual</h2>
+      <p>Escolha uma blusa para experimentar virtualmente.</p>
+      <div class="provador-box">
+        <img src="IMAGENS/provador.png" alt="Modelo usando blusa" />
+        <select id="blusa-select">
+          <option>Blusa MCD Casual</option>
+          <option>Blusa MCD Inflabee</option>
+          <option>Kit MCD 772</option>
+          <option>Boné LOST</option>
+        </select>
+      </div>
+    </section>
+  </main>
+
+  <footer id="main-footer" class="container">
+    <p>(31) 94983-64384</p>
+    <p>MCSTORY@GMAIL.COM</p>
+    <p>@MCSTORY</p>
+    <p>TRABALHO: KAIKY | KAYLANE | HUGO</p>
+  </footer>
+
+  <!-- Drawer / Aba lateral do carrinho -->
+  <div id="cart-overlay" class="cart-overlay hidden"></div>
+  <aside id="cart-drawer" class="cart-drawer hidden" aria-hidden="true">
+    <header class="drawer-header">
+      <h3>Seu Carrinho</h3>
+      <button id="close-cart" aria-label="Fechar carrinho">✖</button>
+    </header>
+
+    <div class="drawer-content">
+      <ul id="drawer-list" class="drawer-list">
+        <li class="empty">Nenhum item no carrinho.</li>
+      </ul>
+
+      <div class="drawer-footer">
+        <p id="drawer-total">Total: R$ 0,00</p>
+        <div class="drawer-actions">
+          <button id="clear-cart" class="btn-action">Esvaziar Carrinho</button>
+          <button id="checkout" class="btn-action primary">Finalizar Compra</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <script src="script/script.js"></script>
+</body>
+</html>
